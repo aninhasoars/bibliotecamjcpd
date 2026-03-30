@@ -1,0 +1,7 @@
+eco "# bibliotecamjcpd" >> README.md
+git initTradução
+git adicionar README.md
+git commit -m "primeiro commit"
+ramo git -M principal
+git remoto adicionar origem https://github.com/aninhasoars/bibliotecamjcpd.git
+git push -u origem principal
